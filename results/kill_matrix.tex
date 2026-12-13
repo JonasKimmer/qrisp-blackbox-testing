@@ -1,0 +1,32 @@
+\begin{tabular}{@{}llccccccccccccc@{}}
+\toprule
+Req. & T & M1 & M2 & M3 & M4 & M5 & M6 & M7 & M8 & M9 & M10 & M11 & M12 & $\Sigma$ \\
+\midrule
+\multirow{4}{*}{CG-0007} & P &  &  &  &  &  &  &  &  &  & \cmark &  &  & 1 \\
+ & N &  &  &  &  &  &  &  &  &  &  &  &  & 0 \\
+ & B &  &  &  &  &  &  &  &  &  & \cmark &  &  & 1 \\
+ & E &  &  &  &  &  &  &  & \cmark &  & \cmark &  &  & 2 \\
+\midrule
+\multirow{4}{*}{CG-0008} & P &  &  &  & \cmark &  &  &  &  &  & \cmark &  &  & 2 \\
+ & N &  &  &  &  &  &  &  &  &  &  &  & \cmark & 1 \\
+ & B &  &  &  & \cmark &  &  &  &  &  &  &  &  & 1 \\
+ & E &  &  &  &  &  &  &  &  &  &  &  &  & 0 \\
+\midrule
+\multirow{4}{*}{CG-0009} & P &  &  &  &  & \cmark &  &  &  & \cmark &  &  &  & 2 \\
+ & N &  &  &  &  &  &  &  &  &  &  &  &  & 0 \\
+ & B &  &  &  &  &  &  &  &  &  &  &  &  & 0 \\
+ & E &  &  &  &  &  &  &  &  &  &  &  &  & 0 \\
+\midrule
+\multirow{4}{*}{CG-0010} & P & \cmark &  &  &  &  & \cmark &  &  &  &  &  &  & 2 \\
+ & N &  &  &  &  &  &  &  &  &  &  & \cmark &  & 1 \\
+ & B & \cmark &  &  &  &  & \cmark &  &  &  &  &  &  & 2 \\
+ & E & \cmark &  &  &  &  & \cmark &  &  &  &  &  &  & 2 \\
+\midrule
+\multirow{4}{*}{CG-0011} & P & \cmark &  &  &  &  &  & \cmark &  &  &  &  &  & 2 \\
+ & N &  &  &  &  &  &  & \cmark &  &  &  &  &  & 1 \\
+ & B & \cmark &  &  &  &  &  & \cmark &  &  &  &  &  & 2 \\
+ & E & \cmark &  &  &  &  & \cmark & \cmark &  &  &  &  &  & 3 \\
+\midrule
+\multicolumn{2}{@{}l}{killed} & \cmark & -- & -- & \cmark & \cmark & \cmark & \cmark & \cmark & \cmark & \cmark & \cmark & \cmark & 10/12 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,6 @@
+qrisp==0.9.10
+numpy==2.4.6
+jax==0.7.1
+jaxlib==0.7.1
+scipy==1.18.1
+pytest==9.2.0
